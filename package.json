@@ -1,7 +1,7 @@
 {
-  "name": "first-salary-guide",
+  "name": "first-salary-blindspot",
   "version": "1.0.0",
-  "description": "AI-powered first salary planning tool for young professionals in India",
+  "description": "AI-powered salary analysis and financial planning platform for young professionals",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -14,7 +14,7 @@
     "AI",
     "chatbot"
   ],
-  "author": "Mallikarjun Gala",
+  "author": "Nagraj Shenoy",
   "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",
